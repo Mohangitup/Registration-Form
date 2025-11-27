@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Register User</h2>
+
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="number" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="address" placeholder="Address" required>
+
+        <button onclick="registerUser()">Register</button>
+    </div>
+
+    <div class="user-list">
+        <h3>Registered Users</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Address</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="userTable">
+                <tr>
+                    <td>Madhan</td>
+                    <td>Madhan231@example.com</td>
+                    <td>9865745328</td>
+                    <td>Chennai</td>
+                    <td>
+                        <button class="update-btn" onclick="editUser(this)">Update</button>
+                        <button class="delete-btn" onclick="deleteUser(this)">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Miruthan</td>
+                    <td>Mir64@example.com</td>
+                    <td>9895234487</td>
+                    <td>Coimbatore</td>
+                    <td>
+                        <button class="update-btn" onclick="editUser(this)">Update</button>
+                        <button class="delete-btn" onclick="deleteUser(this)">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Kamal</td>
+                    <td>kamal58@example.com</td>
+                    <td>9789652789</td>
+                    <td>Madurai</td>
+                    <td>
+                        <button class="update-btn" onclick="editUser(this)">Update</button>
+                        <button class="delete-btn" onclick="deleteUser(this)">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
